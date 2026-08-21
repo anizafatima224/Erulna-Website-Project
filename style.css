@@ -4,4 +4,12 @@ body { background-color: #f7f3f0; color: #333; }
 .logo { font-weight: bold; font-size: 24px; letter-spacing: 1px; }
 .nav-links a { text-decoration: none; color: #666; margin: 0 15px; font-size: 14px; font-weight: 600; }
 .nav-links a.active { color: #000; border-bottom: 2px solid #000; padding-bottom: 4px; }
-.explore-btn { background: #000; color: #fff; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; font-size: 12px; }
+.explore-btn { background: #000; color: #fff; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; font-size: 12px; }.hero-section { position: relative; background: #e3c4b5; padding: 50px 5%; display: flex; justify-content: space-between; align-items: center; border-radius: 0 0 40px 40px; }
+.hero-content h1 { font-size: 38px; color: #fff; margin-top: 15px; line-height: 1.2; }
+.sub-text { font-size: 11px; color: #fff; opacity: 0.8; letter-spacing: 1px; }
+.hero-image-container { position: relative; text-align: center; }
+.main-bulb { max-height: 300px; }
+.floating-card { position: absolute; bottom: -20px; right: -20px; background: rgba(255,255,255,0.8); padding: 10px; border-radius: 10px; display: flex; align-items: center; gap: 10px; width: 200px; }
+.floating-card img { width: 50px; border-radius: 5px; }
+.floating-card h4 { font-size: 10px; }
+.floating-card p { font-size: 8px; color: #666; }
