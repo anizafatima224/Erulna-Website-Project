@@ -12,4 +12,14 @@ body { background-color: #f7f3f0; color: #333; }
 .floating-card { position: absolute; bottom: -20px; right: -20px; background: rgba(255,255,255,0.8); padding: 10px; border-radius: 10px; display: flex; align-items: center; gap: 10px; width: 200px; }
 .floating-card img { width: 50px; border-radius: 5px; }
 .floating-card h4 { font-size: 10px; }
-.floating-card p { font-size: 8px; color: #666; }
+.floating-card p { font-size: 8px; color: #666; }\
+.intro-section { padding: 80px 5%; display: flex; justify-content: space-between; align-items: center; gap: 40px; }
+.intro-text-area { max-width: 400px; }
+.section-tag { font-size: 12px; letter-spacing: 2px; color: #777; font-weight: bold; }
+.intro-text-area h2 { font-size: 36px; margin: 10px 0; }
+.script-font { font-family: cursive; font-weight: normal; font-style: italic; }
+.desc { font-size: 13px; color: #666; line-height: 1.6; margin-bottom: 20px; }
+.intro-gallery { display: flex; gap: 15px; }
+.intro-gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+.card-sm { width: 150px; height: 200px; }
+.card-lg { width: 250px; height: 350px; }
