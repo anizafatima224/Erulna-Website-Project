@@ -72,4 +72,11 @@ button {
 }
 button:hover {
     opacity: 0.8;
+}@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 15px; }
+    .hero-section, .intro-section, .quality-grid, .footer-row { flex-direction: column; text-align: center; }
+    .intro-gallery { justify-content: center; flex-wrap: wrap; }
+    .quote-form { flex-direction: column; align-items: center; }
+    .quote-form input, .sub-btn { width: 100%; max-width: 300px; }
+    .footer-bottom { flex-direction: column; gap: 10px; text-align: center; }
 }
